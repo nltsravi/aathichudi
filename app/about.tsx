@@ -13,7 +13,7 @@ export default function AboutScreen() {
 
   return (
     <SafeAreaView style={[styles.safeArea, { backgroundColor: theme.background }]}>
-      <Header title="செயலியைப் பற்றி" subtitle="Aathichudi (ஆத்திச்சூடி) v1.0.0" showBack />
+      <Header title="செயலியைப் பற்றி" subtitle="Aathichudi (ஆத்திச்சூடி) v3.0.0" showBack />
 
       <ScrollView contentContainerStyle={styles.scrollContent}>
         {/* App Emblem Box */}

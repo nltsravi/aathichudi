@@ -14,6 +14,7 @@ import { useApp } from '../src/context/AppContext';
 import { Header } from '../src/components/Header';
 import { DecorativeDivider } from '../src/components/DecorativeDivider';
 import { VerseCardImageModal } from '../src/components/VerseCardImageModal';
+import { PronunciationPracticeCard } from '../src/components/PronunciationPracticeCard';
 import { formatVerseText, shareText } from '../src/sharing/shareText';
 import { triggerHaptic } from '../src/utils/haptics';
 
@@ -104,6 +105,11 @@ export default function DailyVerseScreen() {
               </Text>
             </View>
           )}
+        </View>
+
+        {/* Olineri Offline Tamil Pronunciation Practice */}
+        <View style={{ marginBottom: 16 }}>
+          <PronunciationPracticeCard verse={verse} />
         </View>
 
         {/* Reflection Guide */}

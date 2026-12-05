@@ -21,6 +21,7 @@ import { Header } from '../../../src/components/Header';
 import { DecorativeDivider } from '../../../src/components/DecorativeDivider';
 import { VerseCardImageModal } from '../../../src/components/VerseCardImageModal';
 import { AddToCollectionModal } from '../../../src/components/AddToCollectionModal';
+import { PronunciationPracticeCard } from '../../../src/components/PronunciationPracticeCard';
 import { formatVerseText, shareText, copyTextToClipboard } from '../../../src/sharing/shareText';
 import { triggerHaptic } from '../../../src/utils/haptics';
 
@@ -267,6 +268,9 @@ export default function VerseDetailScreen() {
             </View>
           )}
         </View>
+
+        {/* Olineri Offline Tamil Pronunciation Practice */}
+        <PronunciationPracticeCard verse={verse} />
 
         {/* Action Grid */}
         <View style={styles.actionGrid}>

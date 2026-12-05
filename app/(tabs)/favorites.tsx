@@ -45,7 +45,7 @@ export default function FavoritesScreen() {
   };
 
   return (
-    <SafeAreaView style={[styles.safeArea, { backgroundColor: theme.background }]}>
+    <SafeAreaView edges={['top', 'left', 'right']} style={[styles.safeArea, { backgroundColor: theme.background }]}>
       <Header
         title="விருப்பங்கள் (Favorites)"
         subtitle={`மொத்தம் ${favVerses.length} பாடல்கள்`}

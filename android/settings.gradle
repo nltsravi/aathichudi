@@ -36,4 +36,6 @@ rootProject.name = 'Aathichudi'
 expoAutolinking.useExpoVersionCatalog()
 
 include ':app'
+include ':olineri-android'
+project(':olineri-android').projectDir = new File(rootProject.projectDir, '../modules/olineri-core/bindings/android')
 includeBuild(expoAutolinking.reactNativeGradlePlugin)

@@ -12,7 +12,7 @@ export default function PoetsScreen() {
   const poets = useMemo(() => getPoets(), []);
 
   return (
-    <SafeAreaView style={[styles.safeArea, { backgroundColor: theme.background }]}>
+    <SafeAreaView edges={['top', 'left', 'right']} style={[styles.safeArea, { backgroundColor: theme.background }]}>
       <Header title="புலவர்கள்" subtitle="ஔவையார் & மகாகவி பாரதியார்" />
       <ScrollView contentContainerStyle={styles.scrollContent}>
         <View style={styles.introBox}>

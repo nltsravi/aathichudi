@@ -38,7 +38,7 @@ export default function SearchScreen() {
   };
 
   return (
-    <SafeAreaView style={[styles.safeArea, { backgroundColor: theme.background }]}>
+    <SafeAreaView edges={['top', 'left', 'right']} style={[styles.safeArea, { backgroundColor: theme.background }]}>
       <Header title="தேடல் (Search)" subtitle="அனைத்துப் பாடல்களிலும் தேடுக" />
 
       {/* Search Input Bar */}

@@ -1,28 +1,26 @@
 {
   "expo": {
     "name": "Aathichudi",
-    "displayName": "ஆத்திச்சூடி",
     "slug": "aathichudi",
-    "version": "1.0.0",
+    "version": "3.0.0",
     "orientation": "portrait",
     "icon": "./assets/icons/icon.png",
     "scheme": "aathichudi",
     "userInterfaceStyle": "automatic",
-    "splash": {
-      "image": "./assets/splash/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#FDFBF7"
-    },
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.nts.aathichudi",
       "infoPlist": {
-        "NSPhotoLibraryAddUsageDescription": "Aathichudi needs permission to save Tamil verse cards to your photo library."
+        "NSPhotoLibraryAddUsageDescription": "Aathichudi needs permission to save Tamil verse cards to your photo library.",
+        "NSMicrophoneUsageDescription": "Aathichudi uses your microphone offline with Olineri to assess your Tamil pronunciation of Aathichudi verses."
       }
     },
     "android": {
       "package": "com.nts.aathichudi",
-      "versionCode": 1,
+      "versionCode": 3,
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
       "adaptiveIcon": {
         "foregroundImage": "./assets/icons/adaptive-icon.png",
         "backgroundColor": "#4A0E17"

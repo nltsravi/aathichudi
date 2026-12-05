@@ -12,3 +12,6 @@
 -keep class com.facebook.react.turbomodule.** { *; }
 
 # Add any project specific keep options here:
+# Olineri Native JNI Core & Bridge
+-keep class com.olineri.core.** { *; }
+-keep class com.nts.aathichudi.olineri.** { *; }

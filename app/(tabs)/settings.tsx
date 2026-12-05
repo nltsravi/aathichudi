@@ -117,7 +117,7 @@ export default function SettingsScreen() {
   };
 
   return (
-    <SafeAreaView style={[styles.safeArea, { backgroundColor: theme.background }]}>
+    <SafeAreaView edges={['top', 'left', 'right']} style={[styles.safeArea, { backgroundColor: theme.background }]}>
       <Header title="அமைப்புகள்" subtitle="தோற்றம், எழுத்துரு & அறிவிப்புகள்" />
 
       <ScrollView contentContainerStyle={styles.scrollContent}>
@@ -394,7 +394,7 @@ export default function SettingsScreen() {
         {/* Footer Build Info */}
         <View style={styles.footerInfo}>
           <Text style={[styles.versionText, { color: theme.textMuted }]}>
-            Aathichudi (ஆத்திச்சூடி) v1.0.0 (Build 1)
+            Aathichudi (ஆத்திச்சூடி) v3.0.0 (Build 3)
           </Text>
           <Text style={[styles.offlineBadge, { color: theme.accent }]}>
             ✓ 100% Offline • Zero Analytics • விளம்பரங்கள் இல்லை
